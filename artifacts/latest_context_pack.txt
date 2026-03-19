@@ -1,0 +1,18 @@
+## GOAL
+Fix the failing tests/lint with the smallest safe change.
+
+## TEST/ERROR SNIPPET (capped)
+2:=================================== FAILURES ===================================
+9:tests/test_smoke.py:2: AssertionError
+11:FAILED tests/test_smoke.py::test_smoke - assert 1 == 2
+
+## GIT STATUS (capped)
+
+
+## GIT DIFF (capped)
+
+
+## CONSTRAINTS
+- Output: unified diff only (no prose).
+- Keep changes minimal; avoid refactors.
+- Do not add new dependencies.
